@@ -1,0 +1,303 @@
+{
+  "exhaustive": [
+    {
+      "n": 2,
+      "order": 8,
+      "invariant_factors": [
+        8
+      ],
+      "nodes": [
+        6,
+        18
+      ],
+      "valid_unordered": 2,
+      "examples": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "order": 8,
+      "invariant_factors": [
+        2,
+        4
+      ],
+      "nodes": [
+        6,
+        12
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    },
+    {
+      "n": 2,
+      "order": 8,
+      "invariant_factors": [
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        6,
+        0
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    },
+    {
+      "n": 3,
+      "order": 20,
+      "invariant_factors": [
+        20
+      ],
+      "nodes": [
+        17,
+        145,
+        604
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    },
+    {
+      "n": 3,
+      "order": 20,
+      "invariant_factors": [
+        2,
+        10
+      ],
+      "nodes": [
+        17,
+        129,
+        266
+      ],
+      "valid_unordered": 4,
+      "examples": [
+        [
+          1,
+          11,
+          16
+        ],
+        [
+          3,
+          13,
+          18
+        ],
+        [
+          7,
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "order": 48,
+      "invariant_factors": [
+        48
+      ],
+      "nodes": [
+        44,
+        969,
+        12725,
+        59874
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    },
+    {
+      "n": 4,
+      "order": 48,
+      "invariant_factors": [
+        2,
+        24
+      ],
+      "nodes": [
+        44,
+        927,
+        10605,
+        31901
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    },
+    {
+      "n": 4,
+      "order": 48,
+      "invariant_factors": [
+        2,
+        2,
+        12
+      ],
+      "nodes": [
+        44,
+        843,
+        7709,
+        12326
+      ],
+      "valid_unordered": 16,
+      "examples": [
+        [
+          1,
+          13,
+          25,
+          43
+        ],
+        [
+          1,
+          13,
+          31,
+          37
+        ],
+        [
+          1,
+          19,
+          25,
+          37
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "order": 48,
+      "invariant_factors": [
+        2,
+        2,
+        2,
+        6
+      ],
+      "nodes": [
+        44,
+        675,
+        2639,
+        0
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    },
+    {
+      "n": 4,
+      "order": 48,
+      "invariant_factors": [
+        4,
+        12
+      ],
+      "nodes": [
+        44,
+        915,
+        10871,
+        49118
+      ],
+      "valid_unordered": 0,
+      "examples": []
+    }
+  ],
+  "polynomial_fold": [
+    {
+      "n": 2,
+      "modulus": 8,
+      "characteristic": 2,
+      "cases": 4
+    },
+    {
+      "n": 2,
+      "modulus": 8,
+      "characteristic": 3,
+      "cases": 4
+    },
+    {
+      "n": 2,
+      "modulus": 8,
+      "characteristic": 5,
+      "cases": 4
+    },
+    {
+      "n": 2,
+      "modulus": 8,
+      "characteristic": 7,
+      "cases": 4
+    },
+    {
+      "n": 4,
+      "modulus": 56,
+      "characteristic": 2,
+      "cases": 4
+    },
+    {
+      "n": 4,
+      "modulus": 56,
+      "characteristic": 3,
+      "cases": 4
+    },
+    {
+      "n": 4,
+      "modulus": 56,
+      "characteristic": 5,
+      "cases": 4
+    },
+    {
+      "n": 4,
+      "modulus": 56,
+      "characteristic": 7,
+      "cases": 4
+    },
+    {
+      "n": 7,
+      "modulus": 792,
+      "characteristic": 2,
+      "cases": 4
+    },
+    {
+      "n": 7,
+      "modulus": 792,
+      "characteristic": 3,
+      "cases": 4
+    },
+    {
+      "n": 7,
+      "modulus": 792,
+      "characteristic": 5,
+      "cases": 4
+    },
+    {
+      "n": 7,
+      "modulus": 792,
+      "characteristic": 7,
+      "cases": 4
+    }
+  ],
+  "strict_separation": {
+    "subset_valid_ums_invalid": {
+      "modulus": 66,
+      "weights": [
+        2,
+        30,
+        45,
+        63
+      ],
+      "coefficients": [
+        3,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "ums_valid_subset_invalid": {
+      "modulus": 3,
+      "weights": [
+        1,
+        2
+      ],
+      "coefficients": [
+        1,
+        1
+      ]
+    }
+  }
+}
