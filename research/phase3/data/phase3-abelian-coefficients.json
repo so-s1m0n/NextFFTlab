@@ -1,0 +1,74 @@
+[
+  {
+    "n": 2,
+    "cyclic": 8,
+    "binary_width": 1,
+    "order": 8,
+    "coefficients": 16,
+    "basis_pairs": 16
+  },
+  {
+    "n": 3,
+    "cyclic": 10,
+    "binary_width": 2,
+    "order": 20,
+    "coefficients": 64,
+    "basis_pairs": 64
+  },
+  {
+    "n": 4,
+    "cyclic": 12,
+    "binary_width": 4,
+    "order": 48,
+    "coefficients": 256,
+    "basis_pairs": 256
+  },
+  {
+    "n": 5,
+    "cyclic": 14,
+    "binary_width": 8,
+    "order": 112,
+    "coefficients": 1024,
+    "basis_pairs": 1024
+  },
+  {
+    "n": 6,
+    "cyclic": 16,
+    "binary_width": 16,
+    "order": 256,
+    "coefficients": 4096,
+    "basis_pairs": 4096
+  },
+  {
+    "n": 7,
+    "cyclic": 18,
+    "binary_width": 32,
+    "order": 576,
+    "coefficients": 16384,
+    "basis_pairs": 16384
+  },
+  {
+    "n": 8,
+    "cyclic": 20,
+    "binary_width": 64,
+    "order": 1280,
+    "coefficients": 65536,
+    "basis_pairs": 65536
+  },
+  {
+    "n": 9,
+    "cyclic": 22,
+    "binary_width": 128,
+    "order": 2816,
+    "coefficients": 262144,
+    "basis_pairs": 262144
+  },
+  {
+    "n": 10,
+    "cyclic": 24,
+    "binary_width": 256,
+    "order": 6144,
+    "coefficients": 1048576,
+    "basis_pairs": 1048576
+  }
+]

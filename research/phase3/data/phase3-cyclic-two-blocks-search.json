@@ -1,0 +1,1360 @@
+{
+  "checks": [
+    {
+      "family": "original",
+      "n": 1,
+      "modulus": 4,
+      "weights": [
+        1
+      ],
+      "basis_pairs": 4
+    },
+    {
+      "family": "kernel",
+      "n": 1,
+      "modulus": 3,
+      "weights": [
+        2
+      ],
+      "basis_pairs": 4
+    },
+    {
+      "family": "shifted-original",
+      "n": 1,
+      "modulus": 3,
+      "weights": [
+        1
+      ],
+      "basis_pairs": 4
+    },
+    {
+      "family": "short-extension",
+      "n": 1,
+      "modulus": 3,
+      "weights": [
+        2
+      ],
+      "basis_pairs": 4
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 1,
+      "modulus": 3,
+      "weights": [
+        2
+      ],
+      "basis_pairs": 4
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 1,
+      "modulus": 3,
+      "weights": [
+        1
+      ],
+      "basis_pairs": 4
+    },
+    {
+      "family": "original",
+      "n": 2,
+      "modulus": 12,
+      "weights": [
+        3,
+        2
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "kernel",
+      "n": 2,
+      "modulus": 10,
+      "weights": [
+        1,
+        6
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "shifted-original",
+      "n": 2,
+      "modulus": 9,
+      "weights": [
+        3,
+        2
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "short-extension",
+      "n": 2,
+      "modulus": 8,
+      "weights": [
+        1,
+        5
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "even-extension",
+      "n": 2,
+      "modulus": 8,
+      "weights": [
+        1,
+        5
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 2,
+      "modulus": 9,
+      "weights": [
+        3,
+        5
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 2,
+      "modulus": 8,
+      "weights": [
+        1,
+        5
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 2,
+      "modulus": 9,
+      "weights": [
+        3,
+        2
+      ],
+      "basis_pairs": 16
+    },
+    {
+      "family": "original",
+      "n": 3,
+      "modulus": 32,
+      "weights": [
+        7,
+        6,
+        4
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "kernel",
+      "n": 3,
+      "modulus": 28,
+      "weights": [
+        3,
+        2,
+        16
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "shifted-original",
+      "n": 3,
+      "modulus": 25,
+      "weights": [
+        7,
+        6,
+        4
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "short-extension",
+      "n": 3,
+      "modulus": 22,
+      "weights": [
+        3,
+        2,
+        13
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "even-extension",
+      "n": 3,
+      "modulus": 24,
+      "weights": [
+        3,
+        2,
+        15
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 3,
+      "modulus": 25,
+      "weights": [
+        4,
+        7,
+        13
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 3,
+      "modulus": 22,
+      "weights": [
+        1,
+        7,
+        12
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 3,
+      "modulus": 22,
+      "weights": [
+        3,
+        2,
+        13
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "two-blocks-3",
+      "n": 3,
+      "modulus": 25,
+      "weights": [
+        7,
+        6,
+        4
+      ],
+      "basis_pairs": 64
+    },
+    {
+      "family": "original",
+      "n": 4,
+      "modulus": 80,
+      "weights": [
+        15,
+        14,
+        12,
+        8
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "kernel",
+      "n": 4,
+      "modulus": 72,
+      "weights": [
+        7,
+        6,
+        4,
+        40
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "shifted-original",
+      "n": 4,
+      "modulus": 65,
+      "weights": [
+        15,
+        14,
+        12,
+        8
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "short-extension",
+      "n": 4,
+      "modulus": 58,
+      "weights": [
+        7,
+        6,
+        4,
+        33
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "even-extension",
+      "n": 4,
+      "modulus": 64,
+      "weights": [
+        7,
+        6,
+        4,
+        39
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 4,
+      "modulus": 65,
+      "weights": [
+        5,
+        9,
+        17,
+        33
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 4,
+      "modulus": 58,
+      "weights": [
+        1,
+        9,
+        16,
+        30
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 4,
+      "modulus": 56,
+      "weights": [
+        3,
+        2,
+        17,
+        30
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "two-blocks-3",
+      "n": 4,
+      "modulus": 58,
+      "weights": [
+        7,
+        6,
+        4,
+        33
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "two-blocks-4",
+      "n": 4,
+      "modulus": 65,
+      "weights": [
+        15,
+        14,
+        12,
+        8
+      ],
+      "basis_pairs": 256
+    },
+    {
+      "family": "original",
+      "n": 5,
+      "modulus": 192,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "kernel",
+      "n": 5,
+      "modulus": 176,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        96
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "shifted-original",
+      "n": 5,
+      "modulus": 161,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "short-extension",
+      "n": 5,
+      "modulus": 146,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        81
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "even-extension",
+      "n": 5,
+      "modulus": 160,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        95
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 5,
+      "modulus": 161,
+      "weights": [
+        6,
+        11,
+        21,
+        41,
+        81
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 5,
+      "modulus": 146,
+      "weights": [
+        1,
+        11,
+        20,
+        38,
+        74
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 5,
+      "modulus": 140,
+      "weights": [
+        3,
+        2,
+        21,
+        38,
+        72
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "two-blocks-3",
+      "n": 5,
+      "modulus": 140,
+      "weights": [
+        7,
+        6,
+        4,
+        41,
+        74
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "two-blocks-4",
+      "n": 5,
+      "modulus": 146,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        81
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "two-blocks-5",
+      "n": 5,
+      "modulus": 161,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16
+      ],
+      "basis_pairs": 1024
+    },
+    {
+      "family": "original",
+      "n": 6,
+      "modulus": 448,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "kernel",
+      "n": 6,
+      "modulus": 416,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        224
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "shifted-original",
+      "n": 6,
+      "modulus": 385,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "short-extension",
+      "n": 6,
+      "modulus": 354,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        193
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "even-extension",
+      "n": 6,
+      "modulus": 384,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        223
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 6,
+      "modulus": 385,
+      "weights": [
+        7,
+        13,
+        25,
+        49,
+        97,
+        193
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 6,
+      "modulus": 354,
+      "weights": [
+        1,
+        13,
+        24,
+        46,
+        90,
+        178
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 6,
+      "modulus": 340,
+      "weights": [
+        3,
+        2,
+        25,
+        46,
+        88,
+        172
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-3",
+      "n": 6,
+      "modulus": 336,
+      "weights": [
+        7,
+        6,
+        4,
+        49,
+        90,
+        172
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-4",
+      "n": 6,
+      "modulus": 340,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        97,
+        178
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-5",
+      "n": 6,
+      "modulus": 354,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        193
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "two-blocks-6",
+      "n": 6,
+      "modulus": 385,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32
+      ],
+      "basis_pairs": 4096
+    },
+    {
+      "family": "original",
+      "n": 7,
+      "modulus": 1024,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "kernel",
+      "n": 7,
+      "modulus": 960,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32,
+        512
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "shifted-original",
+      "n": 7,
+      "modulus": 897,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "short-extension",
+      "n": 7,
+      "modulus": 834,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32,
+        449
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "even-extension",
+      "n": 7,
+      "modulus": 896,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32,
+        511
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 7,
+      "modulus": 897,
+      "weights": [
+        8,
+        15,
+        29,
+        57,
+        113,
+        225,
+        449
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 7,
+      "modulus": 834,
+      "weights": [
+        1,
+        15,
+        28,
+        54,
+        106,
+        210,
+        418
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 7,
+      "modulus": 804,
+      "weights": [
+        3,
+        2,
+        29,
+        54,
+        104,
+        204,
+        404
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-3",
+      "n": 7,
+      "modulus": 792,
+      "weights": [
+        7,
+        6,
+        4,
+        57,
+        106,
+        204,
+        400
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-4",
+      "n": 7,
+      "modulus": 792,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        113,
+        210,
+        404
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-5",
+      "n": 7,
+      "modulus": 804,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        225,
+        418
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-6",
+      "n": 7,
+      "modulus": 834,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32,
+        449
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "two-blocks-7",
+      "n": 7,
+      "modulus": 897,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64
+      ],
+      "basis_pairs": 16384
+    },
+    {
+      "family": "original",
+      "n": 8,
+      "modulus": 2304,
+      "weights": [
+        255,
+        254,
+        252,
+        248,
+        240,
+        224,
+        192,
+        128
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "kernel",
+      "n": 8,
+      "modulus": 2176,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64,
+        1152
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "shifted-original",
+      "n": 8,
+      "modulus": 2049,
+      "weights": [
+        255,
+        254,
+        252,
+        248,
+        240,
+        224,
+        192,
+        128
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "short-extension",
+      "n": 8,
+      "modulus": 1922,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64,
+        1025
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "even-extension",
+      "n": 8,
+      "modulus": 2048,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64,
+        1151
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-0",
+      "n": 8,
+      "modulus": 2049,
+      "weights": [
+        9,
+        17,
+        33,
+        65,
+        129,
+        257,
+        513,
+        1025
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-1",
+      "n": 8,
+      "modulus": 1922,
+      "weights": [
+        1,
+        17,
+        32,
+        62,
+        122,
+        242,
+        482,
+        962
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-2",
+      "n": 8,
+      "modulus": 1860,
+      "weights": [
+        3,
+        2,
+        33,
+        62,
+        120,
+        236,
+        468,
+        932
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-3",
+      "n": 8,
+      "modulus": 1832,
+      "weights": [
+        7,
+        6,
+        4,
+        65,
+        122,
+        236,
+        464,
+        920
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-4",
+      "n": 8,
+      "modulus": 1824,
+      "weights": [
+        15,
+        14,
+        12,
+        8,
+        129,
+        242,
+        468,
+        920
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-5",
+      "n": 8,
+      "modulus": 1832,
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        257,
+        482,
+        932
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-6",
+      "n": 8,
+      "modulus": 1860,
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32,
+        513,
+        962
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-7",
+      "n": 8,
+      "modulus": 1922,
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64,
+        1025
+      ],
+      "basis_pairs": 65536
+    },
+    {
+      "family": "two-blocks-8",
+      "n": 8,
+      "modulus": 2049,
+      "weights": [
+        255,
+        254,
+        252,
+        248,
+        240,
+        224,
+        192,
+        128
+      ],
+      "basis_pairs": 65536
+    }
+  ],
+  "fixed_vectors": [
+    {
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64
+      ],
+      "range": [
+        576,
+        1024
+      ],
+      "valid_moduli": [
+        897,
+        961,
+        993,
+        1009,
+        1017,
+        1021,
+        1023,
+        1024
+      ]
+    },
+    {
+      "weights": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32,
+        512
+      ],
+      "range": [
+        576,
+        1024
+      ],
+      "valid_moduli": [
+        897,
+        960
+      ]
+    },
+    {
+      "weights": [
+        4,
+        6,
+        7,
+        49,
+        90,
+        172,
+        336
+      ],
+      "range": [
+        576,
+        1024
+      ],
+      "valid_moduli": [
+        1008
+      ]
+    },
+    {
+      "weights": [
+        8,
+        12,
+        14,
+        15,
+        97,
+        178,
+        340
+      ],
+      "range": [
+        576,
+        1024
+      ],
+      "valid_moduli": [
+        1020
+      ]
+    }
+  ],
+  "structural_search": [
+    {
+      "family": "fixed-offset",
+      "from": 576,
+      "examined_until": 834,
+      "first": {
+        "modulus": 834,
+        "offset": 64,
+        "weights": [
+          63,
+          62,
+          60,
+          56,
+          48,
+          32,
+          449
+        ]
+      },
+      "counts": [
+        259,
+        251,
+        177209,
+        1
+      ]
+    },
+    {
+      "family": "all-offsets",
+      "from": 576,
+      "examined_until": 834,
+      "first": {
+        "modulus": 834,
+        "offset": 64,
+        "weights": [
+          63,
+          62,
+          60,
+          56,
+          48,
+          32,
+          449
+        ]
+      },
+      "counts": [
+        181826,
+        17807,
+        13396679,
+        1
+      ]
+    }
+  ],
+  "field_moduli": [
+    {
+      "modulus": 896,
+      "first": {
+        "modulus": 896,
+        "offset": 64,
+        "weights": [
+          63,
+          62,
+          60,
+          56,
+          48,
+          32,
+          511
+        ]
+      },
+      "counts": [
+        65,
+        1,
+        511,
+        1
+      ]
+    },
+    {
+      "modulus": 952,
+      "first": {
+        "modulus": 952,
+        "offset": 64,
+        "weights": [
+          63,
+          62,
+          60,
+          56,
+          48,
+          32,
+          567
+        ]
+      },
+      "counts": [
+        65,
+        1,
+        567,
+        1
+      ]
+    }
+  ],
+  "two_extensions": {
+    "range": [
+      576,
+      804
+    ],
+    "moduli": 229,
+    "first_shifts": 30261,
+    "second_shift_checks": 2380937,
+    "first": {
+      "weights": [
+        31,
+        30,
+        28,
+        24,
+        16,
+        225,
+        418
+      ],
+      "modulus": 804
+    }
+  },
+  "balanced": {
+    "weights": [
+      7,
+      6,
+      4,
+      57,
+      106,
+      204,
+      400
+    ],
+    "modulus": 792
+  },
+  "smaller_step_counterexample": {
+    "weights": [
+      7,
+      6,
+      4,
+      49,
+      90,
+      172,
+      336
+    ],
+    "modulus": 664,
+    "witness": {
+      "kind": "duplicate-subset",
+      "masks": [
+        0,
+        127
+      ],
+      "residue": 0
+    }
+  },
+  "counterexamples": [
+    {
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64
+      ],
+      "modulus": 896,
+      "witness": {
+        "kind": "basis-pair",
+        "a": 1,
+        "b": 127,
+        "target": 0,
+        "expected": null,
+        "residue": 0
+      }
+    },
+    {
+      "weights": [
+        127,
+        126,
+        124,
+        120,
+        112,
+        96,
+        64
+      ],
+      "modulus": 960,
+      "witness": {
+        "kind": "basis-pair",
+        "a": 65,
+        "b": 127,
+        "target": 0,
+        "expected": null,
+        "residue": 0
+      }
+    }
+  ]
+}

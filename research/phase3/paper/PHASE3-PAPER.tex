@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Optimal Additive Encodings for Subset Convolution},
+  pdfauthor={},pdfsubject={NextFFTlab Phase 3 Research Preview candidate}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\C}{\mathbb Z}
+\newcommand{\eps}{\varepsilon}
+\title{Optimal Additive Encodings for Subset Convolution\\
+\large NextFFTlab v0.3.0 Research Preview Candidate}
+\author{}
+\date{November 28, 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study one-product reductions of subset convolution to a finite group algebra, with additive encoding of both inputs and direct coefficient extraction. For every \(n\ge2\), the least possible order of a finite abelian host is \((n+2)2^{n-1}\). We characterize equality and obtain a unique marked group up to isomorphism, namely \(C_{2(n+2)}\times C_2^{n-2}\) with the weights specified below. Consequently a cyclic host cannot attain equality for \(n\ge3\). We also give a cyclic construction of length \((n-1)2^n+2^{\lfloor n/2\rfloor}+2^{\lceil n/2\rceil}\). Combined with the cited formal polynomial multiplication bound, it gives division-free arithmetic circuits of size \(O_\eps(2^n n^{3/2+\eps})\) over every field. This draft records the proofs, finite checks, and the distinction from the unique multiset-sum problem. Priority remains to be established.
+\end{abstract}
+
+\section{Model and lower bound}
+
+Write \(C_m=\C/m\C\). For weights \(w_0,\ldots,w_{n-1}\) in an abelian group \(G\), let \(E(S)=\sum_{i\in S}w_i\). The required property is
+\[
+E(A)+E(B)=E(S)\quad\Longleftrightarrow\quad A\cap B=\varnothing,\quad A\cup B=S.
+\]
+Equivalently, the only \(d\in\{-1,0,1,2\}^n\) with \(\sum_i d_iw_i=0\) is the zero vector. Indeed, each \(d_i\) can be realized independently as \(1_A(i)+1_B(i)-1_S(i)\). In particular \(E\) is injective. Map both inputs to the positions \(E(S)\), multiply in the group algebra, and extract those same positions. The equivalence above proves correctness over any commutative coefficient ring.
+
+\begin{lemma}[Translation chain]\label{lem:chain}
+For every such encoding in a finite abelian group, \(|G|\ge(n+2)2^{n-1}\).
+\end{lemma}
+\begin{proof}
+Let \(B=\{E(A):A\subseteq[n]\}\), and let \(P_j\) consist of the first \(j\) entries in any ordering. Start with \(B\); for each \(j\ge1\) take the elements \(E(A)+E(P_j)\) with \(A\) containing the \(j\)-th entry. If one of these agrees with \(E(A')+E(P_i)\) for \(i<j\), cancellation gives \(E(A)+E(P_j\setminus P_i)=E(A')\), which is forbidden because of the shared \(j\)-th entry. Each step contributes \(2^{n-1}\) distinct elements. At equality these blocks partition \(G\) for every ordering.
+\end{proof}
+
+\section{Sharpness and classification}\label{sec:sharpness}
+
+Set \(t=n+2\). In \(C_{2t}\times C_2^{n-2}\) take
+\[
+(1,0),\qquad (1,e_i)\quad(1\le i\le n-2),\qquad (t+1,\mathbf1).
+\]
+In a zero relation, let \(b=d_{n-1}\), \(s=\sum_i d_i\). The first coordinate gives \(s+tb\equiv0\pmod{2t}\), and the middle coefficients share the parity of \(b\). If \(b\) is even, the bound \(-n\le s\le2n\) forces \(s=0\). All entries other than \(d_0\) are even and nonnegative. Then \(d_0\) is also even and nonnegative, so all entries vanish. If \(b\) is odd, \(-n\le s\le n+1<t\) and \(s\equiv t\pmod{2t}\), a contradiction. The empty binary factor when \(n=2\) is allowed.
+
+\begin{lemma}[Adjacent exchange]\label{lem:exchange}
+At equality in the lower bound, \(2w_i=2w_j\) for every \(i,j\).
+\end{lemma}
+\begin{proof}
+Place \(i,j\) first in the ordering and let \(B'\) be the subset-sum set of the remaining weights. The two steps associated with \(i,j\), after splitting by the other distinguished index, give four translates of \(B'\) by
+\[
+2w_i,\quad 2w_i+w_j,\quad w_i+2w_j,\quad 2w_i+2w_j .
+\]
+Reversing the order changes the first shift to \(2w_j\) and leaves the other three shifts and every other block unchanged. Because both partitions are disjoint, the two remaining sets coincide. Thus \(2w_i-2w_j\) is a period of \(B'\).
+
+For any subset of the weights, its subset-sum set has no nonzero period. If \(g\neq0\) is a period, then \(0,g,2g\) are in the set. A nonempty subset representing \(g\), used twice, would yield a pair with nonempty intersection whose sum represents the output indexed by \(2g\). This also covers \(2g=0\). Hence the period above vanishes.
+\end{proof}
+
+\begin{theorem}[Equality classification]\label{thm:classification}
+Every optimal ordered tuple is the image of the displayed tuple under a unique additive isomorphism from \(C_{2(n+2)}\times C_2^{n-2}\). In particular \(n\ge3\) precludes a cyclic host at equality.
+\end{theorem}
+\begin{proof}
+Write \(a=w_0\) and \(h_i=w_i-a\) for \(i\ge1\); each \(2h_i=0\). For a prescribed parity vector \(u\in\{0,1\}^{n-1}\) of Hamming weight \(q\), the allowed sums of the coefficients with those middle and final parities fill the whole interval
+\begin{equation}
+[-1-q,\,2n-q]\cap\C .\label{eq:range}
+\end{equation}
+The odd positions offer \(-1,1\), the even positions offer \(0,2\), and the head offers all four consecutive values. In particular every \(s=0,\ldots,t-1\) occurs for every \(u\). A relation \(sa+\sum_i u_ih_i=0\) with such \(s\) and \(u\) therefore forces \(s=0,u=0\).
+
+The \(t2^{n-1}\) expressions \(ra+\sum_i u_i h_i\) for \(0\le r<t\) are all distinct: subtract two, orient the rank difference to be nonnegative, and use \(2h_i=0\) together with the preceding observation. They consequently exhaust \(G\). Represent \(ta=ra+\sum_i u_i h_i\). Then \(r=0\), since otherwise \(1\le t-r<t\). If some \(u_i=0\), then \(q\le n-2\), so \(s=t\) is attainable in \eqref{eq:range}, again a contradiction. Thus
+\[
+ta=\sum_{i=1}^{n-1}h_i.
+\]
+Independence of the \(h_i\) follows from the case \(s=0\). If \(H=\langle h_i\rangle\), the normal representatives give \(G/H\simeq C_t\), and \(ta\) is a nonzero involution. The element \(a\) has order \(2t\). The subgroup generated by \(h_1,\ldots,h_{n-2}\) has trivial intersection with \(\langle a\rangle\), since \(\langle a\rangle\cap H=\{0,ta\}\) and \(ta\) involves the remaining basis vector. The map sending the cyclic generator to \(a\) and the binary basis to \(h_1,\ldots,h_{n-2}\) is surjective and the orders match. It sends the last displayed weight to \(a+ta+\sum_{i=1}^{n-2}h_i=w_{n-1}\). The weights generate, so the marked isomorphism is unique. For \(n\ge3\), \(H\) contains at least four elements of order dividing two, which rules out a cyclic host.
+\end{proof}
+
+\section{Cyclic constructions}\label{sec:cyclic}
+
+\paragraph{Carry identity.}
+Let \(v=\sum_{i=0}^{k-1}d_i2^i\) and \(S=\sum_i d_i\). If \(v+b=q2^k\), then \(c_0=b\) and \(2c_{i+1}=d_i+c_i\) give integer carries ending in \(c_k=q\). This follows by dividing the binary equation by two successively. The sum of the outgoing carries is \(S+b-q\). For \(b=0\) every outgoing carry is 0 or 1. For \(b\ge1\) they are bounded above by \(b\), and for \(b<0\) they are bounded below by \(b\). The bounds follow from \(-1\le d_i\le2\) and parity.
+
+\paragraph{Single binary block.}
+With \(Q=2^n\), the weights \(Q-2^i\) modulo \((n+1)Q\) give, in any zero relation, \(v=qQ\) and \(S-q\equiv0\pmod{n+1}\). The carry sum belongs to \([0,n]\), so all carries and coefficients vanish. More generally, for weights \(u_iQ-2^i\) modulo \(mQ\), the sum on a carry vector is the sum of a subcollection of the \(n\) values \(2u_{i-1}-u_i\) for \(1\le i<n\), and \(2u_{n-1}-1\) for the final carry. Every binary carry vector occurs. If \(m\le n\), two of the \(n+1\) prefix sums coincide in \(C_m\), producing a nonempty zero sum. Hence \((n+1)Q\) is minimal within this projection family.
+
+\paragraph{Two blocks.}
+For \(k+r=n\), put \(Q=2^k\), \(R=2^r\), \(L=(n-1)Q+1\). Use \(Q-2^i\) in the first block, \(Q+L2^j\) in the second, and \(M=Q+LR\). Let \(v,V\) be the binary evaluations of the two coefficient blocks and \(S,T\) their coefficient sums. A zero relation gives
+\[
+Q(S+T)-v+LV=z(Q+LR).
+\]
+Setting \(b=zR-V\) and \(p=S+T-z-(n-1)b\) gives \(v+b=pQ\) and \(V+b=zR\). The two carry sums add to \((n+1)b\). If \(b>0\) the total is at most \(nb\); if \(b<0\) it is at least \(nb\). Therefore \(b=0\), when all carries are nonnegative and sum to zero. This proves validity. Balanced \(k,r\) minimize \(Q+R\), giving
+\[
+M=(n-1)2^n+2^{\lfloor n/2\rfloor}+2^{\lceil n/2\rceil}.
+\]
+For fixed \(k,r\) and \(L=cQ+1\), decreasing \(c\) to \(0\le c\le n-2\) creates a collision: choose common incoming carry 1 and exactly \(c+2\) outgoing carries equal to 1 across the blocks. The reconstructed coefficients satisfy the collision equation with that \(L\). For \(n=7\), the balanced construction has length 792 with weights \(4,6,7,57,106,204,400\). The general lower bound and classification give \(577\le M_{\min}^{\rm cyclic}(7)\le792\).
+
+\paragraph{A field-compatible even length.}
+For \(k=n-1\ge1\), use \(Q-2^i\) for the first \(k\) weights, \(x=(k+2)Q-1\) for the last, and \(M=(2k+2)Q\), where \(Q=2^k\).
+The low-block differences \(D=QS-v\) lie in \([-T,2T]\), \(T=(k-1)Q+1\). Low-only relations are excluded by the one-block carry proof since \(M>2T\). In the allowable interval, the remaining possible residues to check are \(x\), \(-x\bmod M=kQ+1\), and \(-2x+M=-2Q+2\); other integer representatives are outside the interval. The first two would have carry sums \(k+1\) with incoming carries \(-1\) and \(1\) respectively, whereas no outgoing carry exceeds 1. The last would have carry sum 0 with incoming carry 2, although the first outgoing carry is positive and the rest are nonnegative. Thus the construction is valid. For \(n=7\), \(M=896\). Over \(\mathbb F_{998244353}\) the only divisors of \(p-1\) between 576 and 1024 are 896, 952, and 1024, so 896 is the least supported NTT length for this problem. Restricting to powers of two gives 1024.
+
+\section{Arithmetic circuits over arbitrary fields}\label{sec:circuits}
+
+The formal polynomial multiplication theorem of \cite{fourier} gives division-free circuits of size \(O_\eps(M(1+\log M)^{1/2+\eps})\) for multiplying two \(M\)-coefficient polynomials over every field, with a field-independent bound constant. Pack the two inputs using the cyclic encoding, compute the ordinary product, and for \(0\le j<M\) add product coefficients \(j\) and \(j+M\), with out-of-range coefficients zero. This imposes \(x^M=1\) using at most \(M\) additional additions. Extraction therefore gives \(O_\eps(2^n n^{3/2+\eps})\) arithmetic gates over every field, including fields whose characteristic divides \(M\). This is a circuit reduction using a cited theorem about formal identities. The experiments here used ordinary multiplication to verify the folding and extraction.
+
+For a separate approach, the Fourier theorem in \cite{fourier} applies directly to the optimal abelian group over fields in which its order is invertible and which contain a primitive root of order \(2(n+2)\). Two forward transforms, \(N\) pointwise products and one inverse transform, where \(N=(n+2)2^{n-1}\), give the same asymptotic exponent in that setting. Over \(\mathbb F_q\) this requires \(2(n+2)\mid q-1\). The arithmetic circuit bound concerns field operations. Bit complexity and machine timing require separate analysis.
+
+\section{Finite evidence}
+
+For positive integer weights and ordinary, noncyclic extraction, exhaustive sorted-tuple search for \(n=7\) gave no solutions of total weight at most 663 and exactly two at 664:
+\[
+(4,6,7,49,90,172,336),\qquad(8,12,14,15,97,178,340).
+\]
+The search maintains the difference set with coefficients in \(\{-1,0,1,2\}\) and prunes invalid prefixes. The candidates were checked against all basis pairs and by integer constraints. They reduce the required power-of-two linear-convolution length from the ternary baseline 4096 to 2048.
+
+For the abelian construction, all \(1{,}398{,}096\) coefficient vectors across \(2\le n\le10\) and an independent \(1{,}398{,}096\) basis pairs passed. The equality search enumerated all abelian group types at the bound in dimensions 2, 3 and 4. The only groups supporting valid tuples were \(C_8\), \(C_{10}\times C_2\), and \(C_{12}\times C_2^2\), with 2, 4, and 16 unordered tuples in the respective labeled group tables. Tests checked every accepted tuple against the basis oracle and the identities used in the classification. A separate test checked cyclic polynomial folding on 48 input pairs chosen in characteristics 2, 3, 5, and 7.
+
+In the dimension-seven same-field comparison, the optimal product-group implementation took 3.86 ms, the 896-slot cyclic implementation 5.38 ms, the rank method 1.59 ms and direct enumeration 0.18 ms (medians). These measurements use classical mixed-radix and Walsh kernels. The bounded timings and finite searches are evidence about the implementations and enumerated domains.
+
+The formal development uses Lean 4.19.0. The signed relation condition for the sharp construction is checked coordinatewise. The equality development uses Mathlib to prove the unique marked additive equivalence and the obstruction in the cyclic model. The accompanying theorem map identifies the exact Lean assumptions and the paper arguments outside its scope, including the group-algebra reduction, the assembled even-length construction and the use of the external circuit theorem.
+
+\section{Relation to previous work}
+
+The ranked zeta method and the ternary group padding appear in \cite{bhkk}. Binary addition and rank filtering occur in \cite{cygan,stoian}. Group-algebra realizations of other bilinear maps include the matrix multiplication framework of \cite{cohnumans}. Ordinary dissociation concerns distinct subset sums \cite{lev}. Our model allows coincidences between some two-fold sums, for example \(2w_i=2w_j\) at equality, and requires correct isolation of all Boolean output coefficients.
+
+Fonollosa's unique multiset-sum property \cite{fonollosa} excludes nonzero relations with \(d_i\ge-1\) and \(\sum_i d_i=0\). This restricts total degree and allows any positive coefficient consistent with that degree. Our forbidden set has \(d_i\le2\) and has no total-degree restriction. Neither condition implies the other in general. In \(C_3\), \((1,2)\) satisfies the fixed-size condition but has the subset-extraction collision \(1+2=0\). Conversely \((2,30,45,63)\) in \(C_{66}\) satisfies subset extraction (the 256 signed coefficient vectors can be checked directly), but \((3,-1,-1,-1)\) is a fixed-size collision. Fonollosa determines the least modulus for a specified family of weights; the minimum across all tuples is a separate conjecture. The companion permanent algorithm extracts one degree-\(n\) target from a product of \(n\) factors \cite{permanent}.
+
+For unique multiset sums over all finite abelian hosts, Inal obtains order \(2^{n-1}\) and classifies equality up to translation and isomorphism, as recorded in the accompanying formal development \cite{inalrepo}. The use of differences \(w_i-w_0\) and their Boolean sums is shared. The fixed-size problem is translation-invariant, and its optimal normal form has a zero first weight. Our condition tests additional unbalanced relations, forces a cyclic quotient of size \(n+2\), and determines the return of its generator as the sum of the binary basis. Our own optimal tuples also satisfy the full fixed-size property: when \(\sum_i d_i=0\), binary independence makes every \(d_i\) even; with \(d_i\ge-1\) this makes all entries nonnegative, hence zero.
+
+The focused literature review found related encodings and counting arguments. It did not locate a prior statement of the same direct-extraction optimization, its exact least order, or its marked classification. The review did not establish academic novelty, and this draft makes no priority claim.
+
+\section*{Authorship and disclosure}
+
+The author byline is pending confirmation. The research brief supplied hypotheses and preliminary checks. OpenAI Codex assisted with proof development, Lean and experiment code, verification, and manuscript drafting. A local Ollama model generated candidate data during exploration. Acceptance relied on mathematical arguments, the Lean kernel for the mapped declarations, and deterministic oracles for finite experiments. The accompanying repository records reproduction commands, dependency revisions, and licensing.
+
+\begin{thebibliography}{9}
+\bibitem{bhkk} A. Björklund, T. Husfeldt, P. Kaski, and M. Koivisto. \emph{Fourier meets Möbius: fast subset convolution}. STOC, 2007. \url{https://arxiv.org/abs/cs/0611101}.
+\bibitem{cygan} M. Cygan and M. Pilipczuk. \emph{Exact and approximate bandwidth}. Theoretical Computer Science, 2010. \url{https://doi.org/10.1016/j.tcs.2010.06.018}.
+\bibitem{stoian} M. Stoian. \emph{Did Fourier really meet Möbius? Fast subset convolution via FFT}. 2024. \url{https://arxiv.org/abs/2404.18522}.
+\bibitem{cohnumans} H. Cohn and C. Umans. \emph{A group-theoretic approach to fast matrix multiplication}. FOCS, 2003. \url{https://arxiv.org/abs/math/0307321}.
+\bibitem{lev} V. F. Lev and R. Yuster. \emph{On the size of dissociated bases}. Electronic Journal of Combinatorics, 2011. \url{https://arxiv.org/abs/1005.0155}.
+\bibitem{fonollosa} J. A. R. Fonollosa. \emph{Minimum modulus for the unique multiset-sum problem}. 2026, version 2. \url{https://arxiv.org/abs/2607.08366v2}.
+\bibitem{permanent} J. A. R. Fonollosa. \emph{Ryser, Glynn, and the discrete Fourier transform: orthogonal schemes for the permanent}. 2026. \url{https://arxiv.org/abs/2607.09949}.
+\bibitem{inalrepo} M. Inal. \emph{The Exact Minimum Order for Unique Multiset Sums in Finite Abelian Groups}. 2026. \href{https://doi.org/10.17605/OSF.IO/C58Q9}{OSF preprint}. The comparison here uses the statements and proof source in the \href{https://github.com/jarfo/min-modulus/blob/e7c78dd63955092b5f8d8a5fa826476337c0f4be/MinModulus/AbelianMin.lean}{pinned companion formal development}.
+\bibitem{fourier} OpenAI. \emph{The logarithmic exponent of finite Fourier transforms}. November 24, 2026 edition. \href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/build/intro.tex}{Fourier theorem} and \href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/build/packing.tex#L7-L13}{formal polynomial multiplication theorem}.
+\end{thebibliography}
+\end{document}

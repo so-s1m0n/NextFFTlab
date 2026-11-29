@@ -1,10 +1,12 @@
 # NextFFT Lab
 
-**v0.2.0 Research Preview 候補** · [English](README.md)
+**v0.3.0 Research Preview 候補** · [English](README.md)
+
+[第3フェーズ](research/phase3/README.md)では、直接抽出する部分集合畳み込みの加法符号化に必要な有限アーベル群の最小位数を扱います。論文、Leanの対応表、決定論的な実験データと再現手順を収録しています。
 
 2026年11月24日のプレプリント「The logarithmic exponent of finite Fourier transforms」を対象とする独立研究です。第2フェーズでは、Walsh–Hadamardに続く構成をコードで検証し、適用条件、実測コスト、未検証の範囲を記録しました。[固定版プレプリント](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf)
 
-[第2フェーズ報告](docs/PHASE2_REPORT.md)から、[論文と検証の対応表・実行例](docs/CONSTRUCTION_MAP.md)と[再現手順](docs/REPRODUCIBILITY.md)へ進めます。公開済みの第1フェーズは [v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) です。このブランチのパッケージ版0.2.0は次のリリース候補を示します。
+[第2フェーズ報告](docs/PHASE2_REPORT.md)と[論文と検証の対応表・実行例](docs/CONSTRUCTION_MAP.md)、[再現手順](docs/REPRODUCIBILITY.md)は、公開済みの [v0.2.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.2.0) に対応します。第1フェーズは [v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) を参照してください。
 
 ## 第1フェーズのWHT研究
 

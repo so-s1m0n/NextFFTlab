@@ -1,10 +1,12 @@
 # NextFFT Lab
 
-**v0.2.0 Research Preview candidate** · [日本語](README.ja.md)
+**v0.3.0 Research Preview candidate** · [日本語](README.ja.md)
+
+[Phase 3](research/phase3/README.md) studies the minimum finite abelian group order for direct additive subset convolution. The preview includes the paper, Lean correspondence, deterministic experiments, and reproduction commands.
 
 An independent study of the November 24, 2026 preprint *The logarithmic exponent of finite Fourier transforms*. Phase 2 verifies executable components beyond Walsh–Hadamard and records their applicability, costs and remaining proof obligations. The project is independent of OpenAI. [Pinned manuscript](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf)
 
-Start with the [Phase 2 report](docs/PHASE2_REPORT.md), [construction map and executable examples](docs/CONSTRUCTION_MAP.md), or [reproduction guide](docs/REPRODUCIBILITY.md). The [published v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) remains the first-phase release. The v0.2.0 package version identifies this branch's release candidate.
+The [Phase 2 report](docs/PHASE2_REPORT.md), [construction map and executable examples](docs/CONSTRUCTION_MAP.md), and [reproduction guide](docs/REPRODUCIBILITY.md) accompany the published [v0.2.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.2.0). The [v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) records the first phase.
 
 ## First-phase WHT results
 

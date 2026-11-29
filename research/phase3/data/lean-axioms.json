@@ -1,0 +1,127 @@
+{
+  "lean": "4.19.0",
+  "lean_commit": "6caaee842e94",
+  "platform": "x86_64-unknown-linux-gnu",
+  "lean_archive_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "declarations": {
+    "Phase3Abelian.coordinatesNoRelation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Abelian.groupOrderLower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Abelian.lowerFromNoRelation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Abelian.matchingOrder": [
+      "propext"
+    ],
+    "Phase3Abelian.optimalLower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.scale_eq_pow": [
+      "propext"
+    ],
+    "Phase3Cyclic.carry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.carryRange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.kernelExtension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.plusOneGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.minusOneGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.incomingTwoGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Cyclic.twoBlocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.all_doubles": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.rank_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.normal_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.normal_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.period_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.optimal_iso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.weights_determine_hom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.no_cyclic_equality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Phase3Classification.optimal_unique_iso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sources_sha256": {
+    "Phase3Abelian.lean": "d0ce8cb4d3a3ea98b7b8288f8aea196af536aeb563408b73a525848f2eee0b22",
+    "Phase3Cyclic.lean": "7ea8836899ccc488586dec9458c1206da9503ddc15c52c72ce1223eb47056e7f",
+    "Phase3Classification.lean": "99ffc477967db828ec20cae6cbe6006c504afe81ee81abfdfc33bcfdcd74f532",
+    "Audit.lean": "705758ad3832d35fe8d17cc8fd6d4fca68568feeb3305198bb136c766315a1ff",
+    "lake-manifest.json": "f283c29ed47b91a7efc045ee6f8df82a6f8d3468b0cb43ac3dd8ea1b1433b2f3"
+  }
+}
