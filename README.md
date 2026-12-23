@@ -15,6 +15,8 @@ Start with the [Phase 2 report](docs/PHASE2_REPORT.md), [construction map and ex
 
 The [first-phase report](docs/FINAL_REPORT.md) separates published results, lab measurements and bounded negative results.
 
+[Modular halving follow-up (December 2026)](docs/PAIR_KERNEL_HALVING.md) independently verifies a multiplication-free four-point kernel and records a new matched Linux comparison. The strict saving-recursion gate remains open.
+
 ## Phase 2: general-length NTT, FFT and applications
 
 [General-length research](docs/GENERAL_LENGTH_RESEARCH.md) records occupied-fiber borrowing, Bostan–Schost interpolation, bounded multi-axis and polynomial packing over small extension fields, and the numerical limits of the tested complex128 factorization. The general-length theorem and saving recursive construction remain open. [Research protocol](docs/AGENT_RESEARCH_PROTOCOL.md)

@@ -5,7 +5,6 @@ from itertools import combinations, product
 from math import comb, prod
 
 from .exact import P
-from .spectral_repair import HALF
 
 
 def _sign(exponent):
@@ -30,11 +29,11 @@ def _pair_query(row, position, half_bits):
         if base & masks[-1]:
             continue
         source = [row[base | mask] for mask in masks]
-        total = sum(source)
+        total = sum(source) % P
+        half_total = (total + P if total & 1 else total) // 2
         for k, mask in enumerate(masks):
-            # Entry from (x,y) to (s,t) is (-1)^((x-s)(t-y))/2.
-            opposite = k ^ 3
-            out[base | mask] = HALF * (total - 2 * source[opposite]) % P
+            # The same kernel is J/2 minus the opposite-corner permutation.
+            out[base | mask] = (half_total - source[k ^ 3]) % P
     return out
 
 
