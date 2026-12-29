@@ -31,6 +31,20 @@ The characteristic-zero follow-up verifies the prime-five split and width-four d
 - [Lean audit](docs/LEAN_FOURIER_AUDIT.md) records the theorem correspondence and the local build blocker.
 - [Saving recursion](docs/RECURSION_GATE.md) gives the exact call and padding requirements. [Shear and subset applications](docs/SHEAR_WORD.md) explains which costs a saving Walsh backend could reduce.
 
+## Try the exact components in under a minute
+
+From a checkout of this repository, Python 3.10+ is enough for these bounded checks; no package installation, credentials, or network calls are needed after cloning.
+
+```sh
+git clone https://github.com/so-s1m0n/NextFFTlab.git
+cd NextFFTlab
+python -m nextfft_lab.verify_components
+```
+
+The command compares cyclic NTT, Walsh, polynomial convolution, geometric evaluation/interpolation, and the superset shear against small exact independent references. It reports ten named checks and fails on a mismatch. This is a quick correctness demonstration, not a benchmark or proof of the paper's general theorem.
+
+Want to reuse a component, reproduce a result, or report a discrepancy? See [the contributor guide](CONTRIBUTING.md) and the [reproduction guide](docs/REPRODUCIBILITY.md).
+
 ## Run the tests
 
 Python 3.10 or newer. Run the commands from a virtual environment in the repository root.

@@ -6,6 +6,14 @@
 
 [第2フェーズ報告](docs/PHASE2_REPORT.md)から、[論文と検証の対応表・実行例](docs/CONSTRUCTION_MAP.md)と[再現手順](docs/REPRODUCIBILITY.md)へ進めます。公開済みの第1フェーズは [v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) です。このブランチのパッケージ版0.2.0は次のリリース候補を示します。
 
+## 最初の動作確認（Python 3.10以上）
+
+```sh
+python -m nextfft_lab.verify_components
+```
+
+リポジトリのルートで実行すると、追加依存関係をインストールせずに有限体上の10項目を厳密に検証できます。これは小規模な正当性確認であり、速度向上や論文全体の実装を意味しません。[英語の導入手順](README.md#try-the-exact-components-in-under-a-minute)と[コントリビューションガイド](CONTRIBUTING.md)も参照してください。
+
 ## 第1フェーズのWHT研究
 
 - **固定テンプレートの正当性。** 有限体 F₉₉₈₂₄₄₃₅₃ 上で行列ペンシル、小規模な Hermite 修復、共有ルーティングを検証しました。例外がゼロの固定テンプレートは、256要素の独立した512入力すべてで古典 Walsh–Hadamard と完全一致しました。例外を含む修復は、小規模な窓で別途検証しました。
