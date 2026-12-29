@@ -1,10 +1,10 @@
 # NextFFT Lab
 
-**v0.2.0 Research Preview 候補** · [English](README.md)
+**v0.2.0 Research Preview** · [English](README.md)
 
 2026年11月24日のプレプリント「The logarithmic exponent of finite Fourier transforms」を対象とする独立研究です。第2フェーズでは、Walsh–Hadamardに続く構成をコードで検証し、適用条件、実測コスト、未検証の範囲を記録しました。[固定版プレプリント](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf)
 
-[第2フェーズ報告](docs/PHASE2_REPORT.md)から、[論文と検証の対応表・実行例](docs/CONSTRUCTION_MAP.md)と[再現手順](docs/REPRODUCIBILITY.md)へ進めます。公開済みの第1フェーズは [v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) です。このブランチのパッケージ版0.2.0は次のリリース候補を示します。
+[第2フェーズ報告](docs/PHASE2_REPORT.md)から、[論文と検証の対応表・実行例](docs/CONSTRUCTION_MAP.md)と[再現手順](docs/REPRODUCIBILITY.md)へ進めます。公開済み版は [v0.1.0](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0)、[v0.2.0](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.2.0)（プレリリース）です。main にはその後の研究と再現性改善を含みます。
 
 ## 最初の動作確認（Python 3.10以上）
 
@@ -13,6 +13,10 @@ python -m nextfft_lab.verify_components
 ```
 
 リポジトリのルートで実行すると、追加依存関係をインストールせずに有限体上の10項目を厳密に検証できます。これは小規模な正当性確認であり、速度向上や論文全体の実装を意味しません。[英語の導入手順](README.md#try-the-exact-components-in-under-a-minute)と[コントリビューションガイド](CONTRIBUTING.md)も参照してください。
+
+## 他言語との比較に使える共通検証データ
+
+[JSON形式の厳密なテストデータ](fixtures/exact-vectors-v1.json)を公開しています。2種類の有限体に対し46件の既知解を定義し、関数の正当性を比較できます。NextFFTlab自身の有限体では23件を実際の実装で検証し、Goldilocks有限体は別の参照データです。[仕様・再現手順・外部利用の記録](docs/INTEROP.md)を参照してください。
 
 ## 第1フェーズのWHT研究
 

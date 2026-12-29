@@ -1,6 +1,6 @@
 # NextFFT Lab
 
-**v0.2.0 Research Preview candidate** · [日本語](README.ja.md)
+**v0.2.0 Research Preview and ongoing research** · [日本語](README.ja.md)
 
 An independent study of the November 24, 2026 preprint *The logarithmic exponent of finite Fourier transforms*. Phase 2 verifies executable components beyond Walsh–Hadamard and records their applicability, costs and remaining proof obligations. The project is independent of OpenAI. [Pinned manuscript](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf)
 
@@ -10,7 +10,7 @@ The ambition of NextFFT Lab is to turn advances in mathematical theory into meas
 
 My long-term goal is to help make powerful computation more accessible, enabling researchers and developers to solve larger problems with fewer resources. By sharing reproducible experiments, including negative results, I hope to contribute to a future where mathematical discoveries translate into tangible benefits for society.
 
-Start with the [Phase 2 report](docs/PHASE2_REPORT.md), [construction map and executable examples](docs/CONSTRUCTION_MAP.md), or [reproduction guide](docs/REPRODUCIBILITY.md). The [published v0.1.0 Research Preview](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) remains the first-phase release. The v0.2.0 package version identifies this branch's release candidate.
+Start with the [Phase 2 report](docs/PHASE2_REPORT.md), [construction map and executable examples](docs/CONSTRUCTION_MAP.md), or [reproduction guide](docs/REPRODUCIBILITY.md). Published research snapshots: [v0.1.0](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.1.0) and [v0.2.0](https://github.com/so-s1m0n/NextFFTlab/releases/tag/v0.2.0) (a prerelease, November 27, 2026). Main now includes post-release research and reproducibility changes; historical reports retain their original candidate status.
 
 ## First-phase WHT results
 
@@ -44,6 +44,12 @@ python -m nextfft_lab.verify_components
 The command compares cyclic NTT, Walsh, polynomial convolution, geometric evaluation/interpolation, and the superset shear against small exact independent references. It reports ten named checks and fails on a mismatch. This is a quick correctness demonstration, not a benchmark or proof of the paper's general theorem.
 
 Want to reuse a component, reproduce a result, or report a discrepancy? See [the contributor guide](CONTRIBUTING.md) and the [reproduction guide](docs/REPRODUCIBILITY.md).
+
+## Use the reference data in another language
+
+[Portable exact vectors (JSON)](fixtures/exact-vectors-v1.json) cover two finite fields and 46 named cases for transforms, polynomial products, geometric interpolation and subset sums. [Interoperability and external reproduction](docs/INTEROP.md) specifies indexing, roots, encodings, provenance and the Rust comparison. The local implementation is checked on its own field; Goldilocks is a separate reference dataset.
+
+The independent [Fourier Circuit Lab](https://github.com/postcraft7/fourier-circuit-lab/blob/fd8777d902cef5e3acb3937880ff6c7acea84dbd/REPRODUCE.md) identifies NextFFTlab v0.2.0 as an implementation reference, including a pinned Python reproduction. This is documented downstream use, not a claim of widespread adoption or a faster general transform.
 
 ## Run the tests
 
