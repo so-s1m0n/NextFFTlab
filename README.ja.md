@@ -14,6 +14,8 @@ python -m nextfft_lab.verify_components
 
 リポジトリのルートで実行すると、追加依存関係をインストールせずに有限体上の10項目を厳密に検証できます。これは小規模な正当性確認であり、速度向上や論文全体の実装を意味しません。[英語の導入手順](README.md#try-the-exact-components-in-under-a-minute)と[コントリビューションガイド](CONTRIBUTING.md)も参照してください。
 
+再現可能な計算結果の不一致に対する任意の有償AI支援診断（$5・1例）は[試験提供の詳細](https://github.com/so-s1m0n/NextFFTlab/issues/9)へ。通常のOSSバグ報告は無料です。
+
 ## 他言語との比較に使える共通検証データ
 
 [JSON形式の厳密なテストデータ](fixtures/exact-vectors-v1.json)を公開しています。2種類の有限体に対し46件の既知解を定義し、関数の正当性を比較できます。NextFFTlab自身の有限体では23件を実際の実装で検証し、Goldilocks有限体は別の参照データです。[仕様・再現手順・外部利用の記録](docs/INTEROP.md)を参照してください。
