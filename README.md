@@ -45,6 +45,8 @@ The command compares cyclic NTT, Walsh, polynomial convolution, geometric evalua
 
 Want to reuse a component, reproduce a result, or report a discrepancy? See [the contributor guide](CONTRIBUTING.md) and the [reproduction guide](docs/REPRODUCIBILITY.md).
 
+For optional AI-assisted, one-case numerical mismatch diagnostics ($5), see [the pilot details](https://github.com/so-s1m0n/NextFFTlab/issues/9). Ordinary OSS bug reports remain free.
+
 ## Use the reference data in another language
 
 [Portable exact vectors (JSON)](fixtures/exact-vectors-v1.json) cover two finite fields and 46 named cases for transforms, polynomial products, geometric interpolation and subset sums. [Interoperability and external reproduction](docs/INTEROP.md) specifies indexing, roots, encodings, provenance and the Rust comparison. The local implementation is checked on its own field; Goldilocks is a separate reference dataset.
